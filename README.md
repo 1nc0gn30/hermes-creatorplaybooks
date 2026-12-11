@@ -46,4 +46,4 @@ pytest -c tests/pytest.ini
 
 ---
 
-Engineered by Neal Frazier Tech ([@1nc0gn30](https://github.com/1nc0gn30)) • [NullAI Platform](https://nullai.tech)
+Engineered by [@1nc0gn30](https://github.com/1nc0gn30) • [NullAI Platform](https://nullai.tech)
